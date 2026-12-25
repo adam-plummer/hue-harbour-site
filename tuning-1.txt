@@ -1,0 +1,26 @@
+Hue Harbour tuning 1
+# Numbers for the game that can be changed without a new version. The game looks here a few seconds
+# after it opens, and uses what it finds from the next time it's opened.
+#
+# Take the # off the front of a line to use it, and change the number. Put the # back (or delete the
+# line) to go back to the game's own number. A line the game can't use is skipped.
+#
+# The names, each with the game's own number. The limits are in brackets.
+#
+# ContinueCost = 900        coins for more moves on a lost level (100 to 5000)
+# ContinueGems = 90         the same in gems (10 to 500)
+# ContinueMoves = 5         how many moves that buys (3 to 15)
+# RefillCost = 600          coins to fill the lives (100 to 5000)
+# LifeMinutes = 30          minutes for a life to come back (5 to 120)
+# WinCoins = 30             coins for a win (5 to 300)
+# CoinsPerMoveLeft = 5      and for each move left (0 to 50)
+# CoinsPerTip = 1           coins in a tip (0 to 10)
+# StartCoins = 1000         coins in a new game (0 to 5000)
+# BloomCoins = 50           coins for a flower in the garden (5 to 300)
+# SplashCoins = 100         coins for winning the Daily Splash (10 to 1000)
+# VisitorWants = 12         blobs the visitor asks for (6 to 12)
+# AdsPerDay = 3             of each optional ad (0 to 10, and 0 switches them off)
+# AdsFromLevel = 7          levels won before the first ad is offered (7 to 200)
+#
+# And the moves for any level, by its number (5 to 60):
+# moves 23 = 24

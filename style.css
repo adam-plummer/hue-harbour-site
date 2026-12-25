@@ -1,0 +1,196 @@
+/* Hue Harbour - the game's website (milestone 7), after Crystal Grimoire's. The game's own colours, and its type, Fredoka, kept on
+   the site itself so that visiting it doesn't tell Google (fonts/Fredoka-licence.txt). */
+
+@font-face {
+    font-family: "Fredoka";
+    src: url("fonts/Fredoka-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Fredoka";
+    src: url("fonts/Fredoka-Bold.ttf") format("truetype");
+    font-weight: 700;
+    font-display: swap;
+}
+
+:root {
+    --cream: #fff9ef;
+    --sand: #ecdfc8;
+    --ink: #3b3346;
+    --ink-soft: #62576f;
+    --coral: #ce372a;
+    --sea: #0b6e5a;
+    --sky: #bfe4f5;
+    --lilac: #e9e0fa;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    background: var(--sky);
+}
+
+body {
+    margin: 0;
+    padding: 24px 16px 48px;
+    font-family: "Fredoka", "Trebuchet MS", sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    color: var(--ink);
+}
+
+.sheet {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 36px 40px 40px;
+    background: var(--cream);
+    border: 3px solid var(--sand);
+    border-radius: 28px;
+    box-shadow: 0 8px 24px rgba(59, 51, 70, 0.18);
+}
+
+h1,
+h2,
+h3 {
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+h1 {
+    margin: 0 0 4px;
+    font-size: 36px;
+}
+
+h2 {
+    margin: 34px 0 8px;
+    font-size: 25px;
+    color: var(--sea);
+}
+
+h3 {
+    margin: 24px 0 4px;
+    font-size: 20px;
+}
+
+p,
+ul,
+ol {
+    margin: 0 0 12px;
+}
+
+ul,
+ol {
+    padding-left: 24px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+a {
+    color: var(--coral);
+    overflow-wrap: anywhere;
+}
+
+.dated {
+    margin: 0 0 20px;
+    color: var(--ink-soft);
+}
+
+.summary {
+    margin: 20px 0 24px;
+    padding: 18px 22px 8px;
+    background: var(--lilac);
+    border-radius: 20px;
+}
+
+.summary h2 {
+    margin-top: 0;
+    color: var(--ink);
+}
+
+nav {
+    max-width: 760px;
+    margin: 0 auto 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+}
+
+nav a {
+    color: var(--ink);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+nav a:hover,
+nav a:focus {
+    text-decoration: underline;
+}
+
+footer {
+    max-width: 760px;
+    margin: 24px auto 0;
+    text-align: center;
+    font-size: 16px;
+}
+
+.home {
+    text-align: center;
+}
+
+.home h1 {
+    font-size: 42px;
+}
+
+.home .hero {
+    display: block;
+    width: min(100%, 440px);
+    height: auto;
+    margin: 0 auto 20px;
+    border-radius: 24px;
+}
+
+.home .pitch {
+    max-width: 560px;
+    margin: 0 auto 12px;
+}
+
+.call-note {
+    font-weight: 700;
+    color: var(--sea);
+}
+
+.shots {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin: 24px 0;
+}
+
+.shots img {
+    width: 100%;
+    height: auto;
+    border-radius: 14px;
+}
+
+.home .made {
+    margin-top: 20px;
+    font-size: 16px;
+    color: var(--ink-soft);
+}
+
+@media (max-width: 560px) {
+    .sheet {
+        padding: 24px 20px 28px;
+        border-radius: 22px;
+    }
+
+    .shots {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
