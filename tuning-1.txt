@@ -24,3 +24,4 @@ Hue Harbour tuning 1
 #
 # And the moves for any level, by its number (5 to 60):
 # moves 23 = 24
+moves 12 = 23             # was 19 until 29 Dec 2026
